@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiMo Claw Login"
+  short_description: "Sign in to Xiaomi MiMo Studio from exported browser state."
+  default_prompt: "Use $mimo-claw-login with the provided cookies and localStorage exports to sign in to Xiaomi MiMo Studio and create or verify a MiMo Claw session."
