@@ -51,3 +51,7 @@ node .\mimo-claw-login\scripts\mimo_claw_session.js `
 - The script expects site-specific exports for `aistudio.xiaomimimo.com`.
 - Do not commit exported cookies or localStorage files.
 - The script prefers an isolated Playwright browser context over the user's normal Chrome profile.
+
+## License
+
+MIT
